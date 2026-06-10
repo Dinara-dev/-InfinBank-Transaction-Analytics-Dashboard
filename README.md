@@ -30,7 +30,7 @@ Power BI dashboard analyzing bank transaction performance  across branches, acco
 - Category filter & year slicer
 
 ## 📷 Dashboard Preview
-<img width="1280" height="721" alt="image" src="https://github.com/user-attachments/assets/1c19d1bd-d3e9-4f62-ac7b-3967a5782a4e" />
+https://github.com/Dinara-dev/-InfinBank-Transaction-Analytics-Dashboard/blob/main/photo_2026-06-10_14-15-03.jpg
 
 
 ## 🗂️ Dataset
